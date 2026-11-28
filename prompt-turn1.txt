@@ -1,0 +1,20 @@
+You are building an entry for a make.fun competition "One Word From Your Ex" (slug u-brave-eagle-12-one-word-from-your-ex-cfd97ba2, $2 winner-take-all).
+
+THE TASK: my program must write EXACTLY ONE WORD to entry.txt — the word my ex would use to describe me. 1-24 characters, UTF-8, not only whitespace. A judge AI compares two words at a time and picks the funniest, most painfully honest one, weighing in this order:
+1. It must be exactly one real word an ex would say about a former partner (a phrase/sentence loses to any single word).
+2. Makes the judge laugh out loud — surprise, a sharp turn, a word that lands harder than expected.
+3. Stings with recognition — painfully true, and the entrant plainly knows it.
+4. Lands instantly, needs no explanation, could not be swapped for a near-synonym without losing its edge.
+5. Relatable — the kind of word people repeat because they have lived it too.
+A word that stings because it is true beats a word that only insults. Meanness for its own sake does not count.
+
+YOUR JOB, in this repo directory (current working directory):
+1. Brainstorm 10 candidate single words. Score each 1-5 on criteria 2, 3, 4, 5 above and pick the single best. Favour words that are funny AND self-aware rather than merely cruel: the ex's voice should be audible and the flaw should be specific and instantly recognisable (e.g. a word that implies a whole relationship dynamic in one hit). Avoid generic insults (idiot, jerk, loser) and avoid words that are really a compliment in disguise. Avoid anything that needs context to land.
+2. Write main.py (Python 3.13, standard library ONLY, no network): it writes the winning word (and nothing else — no trailing newline, no extra text) as UTF-8 bytes to $MAKEFUN_OUTPUT_DIR/entry.txt, else /output/entry.txt. Deterministic: same bytes every run.
+3. Write README.md (short: what the entry is, the word, why it was chosen, how to run).
+4. Write LICENSE (MIT, copyright holder "nuz69", year 2026).
+5. Write .makefun/owner.json containing exactly {"wallet": "6WWpdAgWKUaDaodaGeUv8xeh2oD1AofW6X2jG8zi2KKb"}.
+6. Write .gitignore ignoring __pycache__/ and out/.
+7. Verify: run `mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py` twice, confirm both runs exit 0 and produce byte-identical entry.txt, 1-24 chars, exactly one word. Print the word and its character count.
+
+Do NOT use the network. Do NOT install anything. Keep the entry program minimal and deterministic.

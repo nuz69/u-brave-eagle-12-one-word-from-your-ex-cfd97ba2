@@ -1,0 +1,7 @@
+Turn 2 — replace the weak word in main.py ("Project"). Do ONLY the two things below in this turn; do not write README or LICENSE now.
+
+1. Pick the single best word an ex would use to describe a former partner. It must: (a) be a word a real ex would actually say, (b) make a reader laugh out loud, (c) sting because it is painfully true, (d) land instantly with no explanation, (e) be relatable to many people. Brainstorm at least 8 candidates of your own, score each briefly on those five points, and pick the single best. Favour words that imply a whole failed relationship dynamic in one hit — for example a word suggesting the romance quietly died and they became flatmates, or that the person was never quite enough, or that they were draining to live with — over generic insults. Avoid generic insults and avoid words that are secretly compliments.
+
+2. Rewrite main.py so it writes ONLY the winning word (no trailing newline, no extra text) as UTF-8 bytes to $MAKEFUN_OUTPUT_DIR/entry.txt, else /output/entry.txt. Python 3.13 stdlib only, no network, deterministic. Then verify: run `mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py` twice, confirm exit 0 both times and byte-identical entry.txt, 1-24 chars, exactly one word. Print the final word, its character count, and your shortlist with scores.
+
+Do NOT use the network. Do NOT install anything. Do NOT write any other files.
